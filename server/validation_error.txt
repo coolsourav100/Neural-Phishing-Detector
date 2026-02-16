@@ -1,0 +1,22 @@
+Neural classifier load error: Error: Could not locate file: "https://huggingface.co/coolsourav100/sms_fraud_model/resolve/main/onnx/model_quantized.onnx".
+    at handleError (file:///D:/ShieldSMS/node_modules/@huggingface/transformers/dist/transformers.node.mjs:32585:11)
+    at getModelFile (file:///D:/ShieldSMS/node_modules/@huggingface/transformers/dist/transformers.node.mjs:32858:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getSession (file:///D:/ShieldSMS/node_modules/@huggingface/transformers/dist/transformers.node.mjs:7873:28)
+    at async file:///D:/ShieldSMS/node_modules/@huggingface/transformers/dist/transformers.node.mjs:7890:73
+    at async Promise.all (index 0)
+    at async constructSessions (file:///D:/ShieldSMS/node_modules/@huggingface/transformers/dist/transformers.node.mjs:7888:31)
+    at async Promise.all (index 0)
+    at async DistilBertForSequenceClassification.from_pretrained (file:///D:/ShieldSMS/node_modules/@huggingface/transformers/dist/transformers.node.mjs:8819:20)
+    at async AutoModelForSequenceClassification.from_pretrained (file:///D:/ShieldSMS/node_modules/@huggingface/transformers/dist/transformers.node.mjs:15440:20)
+Neural classifier load error: Error: Unauthorized access to file: "https://huggingface.co/Xenova/distilbart-mnli-12-1/resolve/main/tokenizer_config.json".
+    at handleError (file:///D:/ShieldSMS/node_modules/@huggingface/transformers/dist/transformers.node.mjs:32585:11)
+    at getModelFile (file:///D:/ShieldSMS/node_modules/@huggingface/transformers/dist/transformers.node.mjs:32858:24)
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
+    at async getModelText (file:///D:/ShieldSMS/node_modules/@huggingface/transformers/dist/transformers.node.mjs:32994:20)
+    at async getModelJSON (file:///D:/ShieldSMS/node_modules/@huggingface/transformers/dist/transformers.node.mjs:33014:18)
+    at async Promise.all (index 1)
+    at async loadTokenizer (file:///D:/ShieldSMS/node_modules/@huggingface/transformers/dist/transformers.node.mjs:25947:18)
+    at async AutoTokenizer.from_pretrained (file:///D:/ShieldSMS/node_modules/@huggingface/transformers/dist/transformers.node.mjs:30317:50)
+    at async Promise.all (index 0)
+    at async loadItems (file:///D:/ShieldSMS/node_modules/@huggingface/transformers/dist/transformers.node.mjs:25818:5)

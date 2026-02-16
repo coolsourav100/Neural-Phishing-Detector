@@ -1,0 +1,222 @@
+﻿ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ
+  ≡ƒ¢í∩╕Å  ShieldSMS ΓÇö Real-World SMS Validation Suite
+  Testing with actual message patterns from India
+ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ
+
+
+ΓöÇΓöÇ Bank OTP ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ£à ≡ƒƒó SBI OTP
+     Score: 80/100 ≡ƒƒó Safe  (expected: safe)
+     Penalties ΓåÆ H:35 U:0 S:0 Boost:+15 | Flags: 3
+  Γ£à ≡ƒƒó HDFC OTP
+     Score: 90/100 ≡ƒƒó Safe  (expected: safe)
+     Penalties ΓåÆ H:25 U:0 S:0 Boost:+15 | Flags: 3
+  Γ£à ≡ƒƒó ICICI OTP
+     Score: 80/100 ≡ƒƒó Safe  (expected: safe)
+     Penalties ΓåÆ H:35 U:0 S:0 Boost:+15 | Flags: 3
+  Γ£à ≡ƒƒó Kotak OTP
+     Score: 93/100 ≡ƒƒó Safe  (expected: safe)
+     Penalties ΓåÆ H:22 U:0 S:0 Boost:+15 | Flags: 1
+
+ΓöÇΓöÇ Bank Alert ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ£à ≡ƒƒó Axis Bank Alert
+     Score: 100/100 ≡ƒƒó Safe  (expected: safe)
+     Penalties ΓåÆ H:5 U:0 S:0 Boost:+15 | Flags: 1
+
+ΓöÇΓöÇ E-Commerce ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ£à ≡ƒƒó Amazon Delivery
+     Score: 100/100 ≡ƒƒó Safe  (expected: safe)
+     Penalties ΓåÆ H:0 U:8 S:0 Boost:+15 | Flags: 1
+  Γ£à ≡ƒƒó Flipkart Shipped
+     Score: 100/100 ≡ƒƒó Safe  (expected: safe)
+     Penalties ΓåÆ H:7 U:0 S:0 Boost:+15 | Flags: 1
+
+ΓöÇΓöÇ Food Delivery ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ£à ≡ƒƒó Zomato Delivery
+     Score: 100/100 ≡ƒƒó Safe  (expected: safe)
+     Penalties ΓåÆ H:0 U:0 S:0 Boost:+15 | Flags: 0
+  Γ£à ≡ƒƒó Swiggy Update
+     Score: 100/100 ≡ƒƒó Safe  (expected: safe)
+     Penalties ΓåÆ H:0 U:0 S:0 Boost:+15 | Flags: 0
+
+ΓöÇΓöÇ Telecom ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ£à ≡ƒƒó Jio Recharge
+     Score: 95/100 ≡ƒƒó Safe  (expected: safe)
+     Penalties ΓåÆ H:20 U:0 S:0 Boost:+15 | Flags: 2
+
+ΓöÇΓöÇ UPI Payment ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ¥î ≡ƒƒó Google Pay UPI
+     Score: 77/100 ≡ƒƒí Suspicious  (expected: safe)
+     Penalties ΓåÆ H:20 U:0 S:3 Boost:+0 | Flags: 3
+  Γ¥î ≡ƒƒó PhonePe Payment
+     Score: 77/100 ≡ƒƒí Suspicious  (expected: safe)
+     Penalties ΓåÆ H:20 U:0 S:3 Boost:+0 | Flags: 3
+
+ΓöÇΓöÇ Travel ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ¥î ≡ƒƒó IRCTC Booking
+     Score: 78/100 ≡ƒƒí Suspicious  (expected: safe)
+     Penalties ΓåÆ H:19 U:0 S:3 Boost:+0 | Flags: 3
+
+ΓöÇΓöÇ Government ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ¥î ≡ƒƒó Aadhaar SMS
+     Score: 77/100 ≡ƒƒí Suspicious  (expected: safe)
+     Penalties ΓåÆ H:20 U:0 S:3 Boost:+0 | Flags: 2
+
+ΓöÇΓöÇ Personal ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ£à ≡ƒƒó Personal Chat
+     Score: 100/100 ≡ƒƒó Safe  (expected: safe)
+     Penalties ΓåÆ H:0 U:0 S:0 Boost:+0 | Flags: 0
+
+ΓöÇΓöÇ Bill Payment ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ£à ≡ƒƒí Unknown Bill Payment
+     Score: 67/100 ≡ƒƒí Suspicious  (expected: suspicious)
+     Penalties ΓåÆ H:20 U:10 S:3 Boost:+0 | Flags: 4
+
+ΓöÇΓöÇ Loan Offer ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ£à ≡ƒƒí Loan Offer SMS
+     Score: 42/100 ≡ƒƒí Suspicious  (expected: suspicious)
+     Penalties ΓåÆ H:45 U:10 S:3 Boost:+0 | Flags: 6
+
+ΓöÇΓöÇ Insurance ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ¥î ≡ƒƒí Insurance Promo
+     Score: 92/100 ≡ƒƒó Safe  (expected: suspicious)
+     Penalties ΓåÆ H:0 U:8 S:0 Boost:+0 | Flags: 1
+
+ΓöÇΓöÇ KYC Scam ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ£à ≡ƒö┤ SBI KYC Phishing
+     Score: 0/100 ≡ƒö┤ Fraud  (expected: fraud)
+     Penalties ΓåÆ H:64 U:40 S:0 Boost:+0 | Flags: 8
+
+ΓöÇΓöÇ Tax Scam ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ£à ≡ƒö┤ Fake Income Tax Refund
+     Score: 0/100 ≡ƒö┤ Fraud  (expected: fraud)
+     Penalties ΓåÆ H:80 U:23 S:3 Boost:+0 | Flags: 11
+
+ΓöÇΓöÇ Prize Scam ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ£à ≡ƒö┤ Fake Paytm Cashback
+     Score: 25/100 ≡ƒö┤ Fraud  (expected: fraud)
+     Penalties ΓåÆ H:35 U:40 S:0 Boost:+0 | Flags: 8
+
+ΓöÇΓöÇ Utility Scam ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ¥î ≡ƒö┤ Electricity Disconnection Threat
+     Score: 72/100 ≡ƒƒí Suspicious  (expected: fraud)
+     Penalties ΓåÆ H:0 U:28 S:0 Boost:+0 | Flags: 2
+
+ΓöÇΓöÇ Account Takeover ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ¥î ≡ƒö┤ WhatsApp Verification Scam
+     Score: 46/100 ≡ƒƒí Suspicious  (expected: fraud)
+     Penalties ΓåÆ H:39 U:15 S:0 Boost:+0 | Flags: 5
+
+ΓöÇΓöÇ Job Scam ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ¥î ≡ƒö┤ Job Offer Scam
+     Score: 52/100 ≡ƒƒí Suspicious  (expected: fraud)
+     Penalties ΓåÆ H:40 U:8 S:0 Boost:+0 | Flags: 4
+
+ΓöÇΓöÇ Loan Scam ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ£à ≡ƒö┤ Loan Approval Phishing
+     Score: 10/100 ≡ƒö┤ Fraud  (expected: fraud)
+     Penalties ΓåÆ H:50 U:40 S:0 Boost:+0 | Flags: 8
+
+ΓöÇΓöÇ Card Fraud Scam ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ£à ≡ƒö┤ Credit Card Fraud Alert
+     Score: 20/100 ≡ƒö┤ Fraud  (expected: fraud)
+     Penalties ΓåÆ H:40 U:40 S:0 Boost:+0 | Flags: 7
+
+ΓöÇΓöÇ Government Impersonation ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ£à ≡ƒö┤ Aadhaar Link Scam
+     Score: 1/100 ≡ƒö┤ Fraud  (expected: fraud)
+     Penalties ΓåÆ H:69 U:30 S:0 Boost:+0 | Flags: 8
+
+ΓöÇΓöÇ Courier Scam ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ¥î ≡ƒö┤ Fake Courier Scam
+     Score: 72/100 ≡ƒƒí Suspicious  (expected: fraud)
+     Penalties ΓåÆ H:20 U:8 S:0 Boost:+0 | Flags: 3
+
+ΓöÇΓöÇ Edge Case ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ£à ≡ƒƒó OTP-only (very short)
+     Score: 89/100 ≡ƒƒó Safe  (expected: safe)
+     Penalties ΓåÆ H:0 U:0 S:11 Boost:+0 | Flags: 2
+  Γ£à ≡ƒƒó Empty Sender
+     Score: 95/100 ≡ƒƒó Safe  (expected: safe)
+     Penalties ΓåÆ H:0 U:0 S:5 Boost:+0 | Flags: 1
+
+ΓöÇΓöÇ Mixed Language ΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇΓöÇ
+  Γ£à ≡ƒö┤ Mixed Hindi-English Scam
+     Score: 35/100 ≡ƒö┤ Fraud  (expected: fraud)
+     Penalties ΓåÆ H:25 U:40 S:0 Boost:+0 | Flags: 6
+
+ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ
+  ≡ƒôè Results: 22/31 passed, 9 failed
+  ≡ƒôê Accuracy: 71%
+ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ
+
+  Γ¥î FAILURES ΓÇö Need Investigation:
+
+  ≡ƒô¢ ≡ƒƒó Google Pay UPI
+     Expected: safe | Got: suspicious (score: 77)
+     Penalties ΓåÆ H:20 U:0 S:3 Boost:+0
+     Top flags:
+       ΓÇó Financial lure detected: "rs." ΓÇö commonly used in fraud messages
+       ΓÇó Monetary amount "Rs.500.00" combined with pressure tactics
+       ΓÇó Sender short-code not in our verified database ΓÇö doesn't mean it's unsafe, but couldn't be verified
+
+  ≡ƒô¢ ≡ƒƒó PhonePe Payment
+     Expected: safe | Got: suspicious (score: 77)
+     Penalties ΓåÆ H:20 U:0 S:3 Boost:+0
+     Top flags:
+       ΓÇó Financial lure detected: "rs." ΓÇö commonly used in fraud messages
+       ΓÇó Monetary amount "Rs.199" combined with pressure tactics
+       ΓÇó Sender short-code not in our verified database ΓÇö doesn't mean it's unsafe, but couldn't be verified
+
+  ≡ƒô¢ ≡ƒƒó IRCTC Booking
+     Expected: safe | Got: suspicious (score: 78)
+     Penalties ΓåÆ H:19 U:0 S:3 Boost:+0
+     Top flags:
+       ΓÇó Uses intimidation: "fir" ΓÇö designed to scare you into acting hastily
+       ΓÇó Excessive use of CAPITAL LETTERS to create urgency
+       ΓÇó Sender short-code not in our verified database ΓÇö doesn't mean it's unsafe, but couldn't be verified
+
+  ≡ƒô¢ ≡ƒƒó Aadhaar SMS
+     Expected: safe | Got: suspicious (score: 77)
+     Penalties ΓåÆ H:20 U:0 S:3 Boost:+0
+     Top flags:
+       ΓÇó Requests sensitive information: "aadhaar" ΓÇö legitimate companies never ask for this via SMS
+       ΓÇó Sender short-code not in our verified database ΓÇö doesn't mean it's unsafe, but couldn't be verified
+
+  ≡ƒô¢ ≡ƒƒí Insurance Promo
+     Expected: suspicious | Got: safe (score: 92)
+     Penalties ΓåÆ H:0 U:8 S:0 Boost:+0
+     Top flags:
+       ΓÇó URL uses insecure HTTP ΓÇö legitimate services use HTTPS
+
+  ≡ƒô¢ ≡ƒö┤ Electricity Disconnection Threat
+     Expected: fraud | Got: suspicious (score: 72)
+     Penalties ΓåÆ H:0 U:28 S:0 Boost:+0
+     Top flags:
+       ΓÇó URL uses an IP address instead of a domain name ΓÇö strong phishing indicator
+       ΓÇó URL uses insecure HTTP ΓÇö legitimate services use HTTPS
+
+  ≡ƒô¢ ≡ƒö┤ WhatsApp Verification Scam
+     Expected: fraud | Got: suspicious (score: 46)
+     Penalties ΓåÆ H:39 U:15 S:0 Boost:+0
+     Top flags:
+       ΓÇó Creates a false sense of urgency: "verify now"
+       ΓÇó Uses intimidation: "your account will be" ΓÇö designed to scare you into acting hastily
+       ΓÇó Suspicious sender name pattern: "whatsapp-security" ΓÇö legitimate companies rarely use this format
+
+  ≡ƒô¢ ≡ƒö┤ Job Offer Scam
+     Expected: fraud | Got: suspicious (score: 52)
+     Penalties ΓåÆ H:40 U:8 S:0 Boost:+0
+     Top flags:
+       ΓÇó Requests sensitive information: "aadhaar" ΓÇö legitimate companies never ask for this via SMS
+       ΓÇó Financial lure detected: "rs." ΓÇö commonly used in fraud messages
+       ΓÇó Monetary amount "Rs.5000" combined with pressure tactics
+
+  ≡ƒô¢ ≡ƒö┤ Fake Courier Scam
+     Expected: fraud | Got: suspicious (score: 72)
+     Penalties ΓåÆ H:20 U:8 S:0 Boost:+0
+     Top flags:
+       ΓÇó Financial lure detected: "rs." ΓÇö commonly used in fraud messages
+       ΓÇó Monetary amount "Rs.200" combined with pressure tactics
+       ΓÇó URL uses insecure HTTP ΓÇö legitimate services use HTTPS
+

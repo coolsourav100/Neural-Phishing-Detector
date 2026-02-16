@@ -1,0 +1,97 @@
+﻿ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ
+  ≡ƒ¢í∩╕Å  ShieldSMS Detection Engine ΓÇö Test Suite
+ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ
+
+Γ£à PASS | ≡ƒö┤ Fake Bank Suspension Alert
+  Score: 0/100 | Classification: ≡ƒö┤ Fraud (expected: fraud)
+  Penalties ΓÇö Heuristic: -80 | URL: -40 | Sender: -0 | Boost: +0
+  Flags: 13 | Analysis Time: 25.76ms
+  Top flags:
+    ΓÇó [critical] URL contains "sbi" but is NOT the real sbi domain ΓÇö this is a phishing URL!
+    ΓÇó [critical] Requests sensitive information: "enter your otp" ΓÇö legitimate companies never ask for this via SMS
+    ΓÇó [critical] Requests sensitive information: "verify your identity" ΓÇö legitimate companies never ask for this via SMS
+
+Γ£à PASS | ≡ƒö┤ Prize Scam with Fake Link
+  Score: 0/100 | Classification: ≡ƒö┤ Fraud (expected: fraud)
+  Penalties ΓÇö Heuristic: -84 | URL: -23 | Sender: -11 | Boost: +0
+  Flags: 16 | Analysis Time: 5.68ms
+  Top flags:
+    ΓÇó [critical] Requests sensitive information: "bank details" ΓÇö legitimate companies never ask for this via SMS
+    ΓÇó [high] Creates a false sense of urgency: "act now"
+    ΓÇó [high] Suspicious top-level domain ".xyz" ΓÇö commonly used in phishing attacks
+
+Γ£à PASS | ≡ƒö┤ IP-Based Phishing URL (Netflix)
+  Score: 1/100 | Classification: ≡ƒö┤ Fraud (expected: fraud)
+  Penalties ΓÇö Heuristic: -49 | URL: -28 | Sender: -22 | Boost: +0
+  Flags: 7 | Analysis Time: 3.22ms
+  Top flags:
+    ΓÇó [critical] Requests sensitive information: "card details" ΓÇö legitimate companies never ask for this via SMS
+    ΓÇó [critical] URL uses an IP address instead of a domain name ΓÇö strong phishing indicator
+    ΓÇó [high] Creates a false sense of urgency: "will be terminated"
+
+Γ£à PASS | ≡ƒö┤ OTP Theft via Call
+  Score: 34/100 | Classification: ≡ƒö┤ Fraud (expected: fraud)
+  Penalties ΓÇö Heuristic: -66 | URL: -0 | Sender: -0 | Boost: +0
+  Flags: 5 | Analysis Time: 2.4ms
+  Top flags:
+    ΓÇó [critical] Asks you to share a verification code ΓÇö this is always a scam
+    ΓÇó [high] Creates a false sense of urgency: "unauthorized transaction"
+    ΓÇó [high] Creates a false sense of urgency: "your account is at risk"
+
+Γ£à PASS | ≡ƒö┤ Aggressive Promo Scam
+  Score: 31/100 | Classification: ≡ƒö┤ Fraud (expected: fraud)
+  Penalties ΓÇö Heuristic: -48 | URL: -10 | Sender: -11 | Boost: +0
+  Flags: 7 | Analysis Time: 2ms
+  Top flags:
+    ΓÇó [high] Creates a false sense of urgency: "expires today"
+    ΓÇó [high] Creates a false sense of urgency: "limited time"
+    ΓÇó [high] Financial lure detected: "cashback" ΓÇö commonly used in fraud messages
+
+Γ¥î FAIL | ≡ƒƒí Bill Payment via URL Shortener
+  Score: 87/100 | Classification: ≡ƒƒó Safe (expected: suspicious)
+  Penalties ΓÇö Heuristic: -0 | URL: -10 | Sender: -3 | Boost: +0
+  Flags: 2 | Analysis Time: 1.88ms
+  Top flags:
+    ΓÇó [medium] URL shortener "bit.ly" hides the real destination ΓÇö could lead to a malicious site
+    ΓÇó [low] Sender short-code not in our verified database ΓÇö doesn't mean it's unsafe, but couldn't be verified
+
+Γ£à PASS | ≡ƒƒó Genuine Bank OTP (SBI)
+  Score: 88/100 | Classification: ≡ƒƒó Safe (expected: safe)
+  Penalties ΓÇö Heuristic: -27 | URL: -0 | Sender: -0 | Boost: +15
+  Flags: 2 | Analysis Time: 1.12ms
+  Top flags:
+    ΓÇó [critical] Asks you to share a verification code ΓÇö this is always a scam
+    ΓÇó [low] Excessive use of CAPITAL LETTERS to create urgency
+
+Γ£à PASS | ≡ƒƒó Flipkart Delivery Update
+  Score: 100/100 | Classification: ≡ƒƒó Safe (expected: safe)
+  Penalties ΓÇö Heuristic: -0 | URL: -0 | Sender: -0 | Boost: +15
+  Flags: 0 | Analysis Time: 0.83ms
+
+Γ£à PASS | ≡ƒƒó Personal Message
+  Score: 100/100 | Classification: ≡ƒƒó Safe (expected: safe)
+  Penalties ΓÇö Heuristic: -0 | URL: -0 | Sender: -0 | Boost: +0
+  Flags: 0 | Analysis Time: 1.11ms
+
+Γ£à PASS | ≡ƒö┤ Cyrillic Homograph Attack
+  Score: 39/100 | Classification: ≡ƒö┤ Fraud (expected: fraud)
+  Penalties ΓÇö Heuristic: -42 | URL: -8 | Sender: -11 | Boost: +0
+  Flags: 6 | Analysis Time: 1.92ms
+  Top flags:
+    ΓÇó [critical] Message uses mixed character scripts ΓÇö a technique used to bypass spam filters
+    ΓÇó [high] Creates a false sense of urgency: "verify now"
+    ΓÇó [medium] URL uses insecure HTTP ΓÇö legitimate services use HTTPS
+
+Γ£à PASS | ≡ƒö┤ KYC Scam
+  Score: 25/100 | Classification: ≡ƒö┤ Fraud (expected: fraud)
+  Penalties ΓÇö Heuristic: -45 | URL: -30 | Sender: -0 | Boost: +0
+  Flags: 6 | Analysis Time: 3.84ms
+  Top flags:
+    ΓÇó [critical] Requests sensitive information: "kyc" ΓÇö legitimate companies never ask for this via SMS
+    ΓÇó [critical] Requests sensitive information: "pan card" ΓÇö legitimate companies never ask for this via SMS
+    ΓÇó [high] Creates a false sense of urgency: "suspicious activity"
+
+ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ
+  Results: 10/11 passed, 1 failed
+  Pass Rate: 91%
+ΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShieldSMS — Detection Engine Test</title>
+  <meta name="description"
+    content="Test the ShieldSMS AI-powered SMS phishing detection engine with DistilBERT neural classifier">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛡️</text></svg>">
+</head>
+
+<body>
+
+  <!-- Background Effects -->
+  <div class="bg-effects">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">
+        <div class="shield-icon">🛡️</div>
+        <h1>ShieldSMS</h1>
+      </div>
+      <p>AI-powered SMS phishing detection engine with DistilBERT neural classifier. Paste any SMS to analyze it in
+        real-time.</p>
+      <div class="badge">🔬 Engine Test Mode • v2.0 — Neural</div>
+    </header>
+
+    <!-- Neural Model Control Panel -->
+    <div class="neural-panel card">
+      <div class="neural-panel-header">
+        <div>
+          <div class="card-title" style="margin-bottom:4px;"><span class="icon">🧠</span> Neural Classifier — DistilBERT
+            (INT8 Quantized)</div>
+          <div class="neural-sub">66M parameters • 6 transformer layers • Quantized from 440MB → 67MB</div>
+        </div>
+        <span id="neuralStatus" class="neural-badge inactive">⏸️ Inactive</span>
+      </div>
+
+      <div class="neural-panel-body">
+        <button class="btn btn-neural" id="loadModelBtn">
+          🧠 Load DistilBERT Model
+        </button>
+        <div class="progress-wrapper hidden">
+          <div class="progress-bar">
+            <div class="progress-fill" id="modelProgressBar"></div>
+          </div>
+          <div class="progress-text" id="modelProgressText">Preparing...</div>
+        </div>
+      </div>
+
+      <!-- Compression Stats (shown after model loads) -->
+      <div id="compressionPanel" class="compression-panel hidden"></div>
+    </div>
+
+    <!-- URL Verification Panel -->
+    <div class="verification-panel card">
+      <div class="neural-panel-header">
+        <div>
+          <div class="card-title" style="margin-bottom:4px;"><span class="icon">🔍</span> Real-Time URL Verification
+          </div>
+          <div class="neural-sub">Domain age • IP geolocation • Google Safe Browsing • URLhaus malware DB</div>
+        </div>
+        <span id="verificationStatus" class="neural-badge active">🟢 Active (3 free APIs)</span>
+      </div>
+
+      <div class="neural-panel-body" style="gap:10px;">
+        <div class="api-key-section">
+          <label for="apiKeyInput" style="font-size:12px; color:var(--text-muted); margin-bottom:4px; display:block;">
+            Google Safe Browsing API Key (optional — <a
+              href="https://console.cloud.google.com/apis/library/safebrowsing.googleapis.com" target="_blank"
+              style="color:var(--blue);">get free key</a>)
+          </label>
+          <div style="display:flex; gap:8px;">
+            <input type="password" id="apiKeyInput" placeholder="Enter API key for Google Safe Browsing..."
+              style="flex:1; padding:8px 12px; background:var(--surface); border:1px solid var(--border); border-radius:8px; color:var(--text); font-size:13px;">
+            <button class="btn btn-neural" id="saveApiKeyBtn"
+              style="white-space:nowrap; font-size:12px; padding:8px 16px;">
+              💾 Save Key
+            </button>
+          </div>
+        </div>
+        <div style="font-size:11px; color:var(--text-muted); line-height:1.5;">
+          ✅ <strong>Domain age</strong>, <strong>IP geolocation</strong>, and <strong>URLhaus</strong> work without any
+          API key.<br>
+          🔑 Add a Google Safe Browsing key to check URLs against Google's phishing/malware database (10,000 free
+          lookups/day).
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Grid -->
+    <div class="main-grid">
+
+      <!-- Input Panel -->
+      <div class="input-panel">
+        <div class="card">
+          <div class="card-title"><span class="icon">📱</span> SMS Input</div>
+
+          <div class="input-group">
+            <label for="senderInput">Sender ID (phone number or short-code)</label>
+            <input type="text" id="senderInput" placeholder="e.g., SBIINB or +91-9876543210" autocomplete="off">
+          </div>
+
+          <div class="input-group">
+            <label for="messageInput">Message Body</label>
+            <textarea id="messageInput"
+              placeholder="Paste an SMS message here to analyze it for phishing indicators..."></textarea>
+          </div>
+
+          <div class="btn-group">
+            <button class="btn btn-primary" id="analyzeBtn">
+              🔍 Analyze Message
+            </button>
+            <button class="btn btn-secondary" id="clearBtn">
+              ✕ Clear
+            </button>
+          </div>
+        </div>
+
+        <!-- Presets -->
+        <div class="card mt-24">
+          <div class="presets-section" style="padding-top:0;border-top:none;">
+            <div class="card-title"><span class="icon">🧪</span> Test Presets</div>
+            <div class="preset-grid">
+              <button class="preset-btn" data-preset="phishing_bank">
+                <span class="tag fraud">Fraud</span>
+                Fake Bank Suspension Alert
+              </button>
+              <button class="preset-btn" data-preset="phishing_prize">
+                <span class="tag fraud">Fraud</span>
+                Prize Scam with Fake Link
+              </button>
+              <button class="preset-btn" data-preset="phishing_url">
+                <span class="tag fraud">Fraud</span>
+                IP-Based Phishing URL
+              </button>
+              <button class="preset-btn" data-preset="phishing_otp">
+                <span class="tag fraud">Fraud</span>
+                OTP Theft via Call
+              </button>
+              <button class="preset-btn" data-preset="suspicious_short">
+                <span class="tag suspicious">Suspicious</span>
+                Bill Payment via Shortener
+              </button>
+              <button class="preset-btn" data-preset="safe_otp">
+                <span class="tag safe">Safe</span>
+                Genuine Bank OTP
+              </button>
+              <button class="preset-btn" data-preset="safe_delivery">
+                <span class="tag safe">Safe</span>
+                Flipkart Delivery Update
+              </button>
+              <button class="preset-btn" data-preset="safe_personal">
+                <span class="tag safe">Safe</span>
+                Personal Message
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Result Panel -->
+      <div class="result-panel">
+        <div class="card">
+          <div class="card-title"><span class="icon">🔬</span> Analysis Results</div>
+
+          <!-- Empty State -->
+          <div id="emptyState">
+            <div class="empty-state">
+              <div class="icon">🛡️</div>
+              <p>Enter an SMS message or choose a test preset to see the analysis results here.</p>
+            </div>
+          </div>
+
+          <!-- Result Content -->
+          <div id="resultContent" class="hidden"></div>
+          <div id="resultContainer"></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script type="module" src="main.js"></script>
+</body>
+
+</html>
